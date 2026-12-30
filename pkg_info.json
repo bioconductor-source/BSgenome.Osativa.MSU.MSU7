@@ -1,0 +1,8 @@
+{
+  "filename": "BSgenome.Osativa.MSU.MSU7_0.99.2.tar.gz",
+  "maintainer": "Wen Yao <ywhzau@gmail.com>",
+  "package": "BSgenome.Osativa.MSU.MSU7",
+  "source_ver": "src/contrib/BSgenome.Osativa.MSU.MSU7_0.99.2.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/BSgenome.Osativa.MSU.MSU7_0.99.2.tar.gz",
+  "version": "0.99.2"
+}
